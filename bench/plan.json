@@ -18,156 +18,77 @@
   "jobs": [
     {
       "variant": "py/pip",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "py/uv",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "py/poetry",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "ts/npm",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "ts/pnpm",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "ts/yarn",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "go/default",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "go/nocache",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "docker/gha",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "docker/registry",
-      "scenario": "S1",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
     },
     {
       "variant": "docker/xbuild",
-      "scenario": "S1",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    }
-  ],
-  "warm": [
-    {
-      "variant": "py/pip",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "py/uv",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "py/poetry",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "ts/npm",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "ts/pnpm",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "ts/yarn",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "go/default",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "go/nocache",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "docker/gha",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "docker/registry",
-      "scenario": "S2",
-      "block": "XB0-1798408418141277000",
-      "runner": "xit-medium-x64",
-      "arm": "XB0"
-    },
-    {
-      "variant": "docker/xbuild",
-      "scenario": "S2",
+      "scenario": "S3",
       "block": "XB0-1798408418141277000",
       "runner": "xit-medium-x64",
       "arm": "XB0"
