@@ -18,142 +18,70 @@
   "jobs": [
     {
       "variant": "py/pip",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "py/uv",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "py/poetry",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "ts/npm",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "ts/pnpm",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "ts/yarn",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "go/default",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "go/nocache",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "docker/gha",
-      "scenario": "S1",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"
     },
     {
       "variant": "docker/registry",
-      "scenario": "S1",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    }
-  ],
-  "warm": [
-    {
-      "variant": "py/pip",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "py/uv",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "py/poetry",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "ts/npm",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "ts/pnpm",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "ts/yarn",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "go/default",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "go/nocache",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "docker/gha",
-      "scenario": "S2",
-      "block": "GH-1798404518582072000",
-      "runner": "ubuntu-24.04",
-      "arm": "GH"
-    },
-    {
-      "variant": "docker/registry",
-      "scenario": "S2",
+      "scenario": "S5",
       "block": "GH-1798404518582072000",
       "runner": "ubuntu-24.04",
       "arm": "GH"

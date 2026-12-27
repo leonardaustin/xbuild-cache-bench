@@ -2,7 +2,7 @@ import { mean, rollups, deviation } from "d3";
 import Papa from "papaparse";
 import { z } from "zod";
 
-export const revision = "base";
+export const revision = "S5";
 
 const record = z.object({ time: z.number(), sample: z.number() });
 
