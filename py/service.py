@@ -29,3 +29,5 @@ def analyse(series: Series):
         "lag_one": float(acf(target, nlags=1)[1]),
         "score": model.score(train, target),
     }
+
+# PR baseline
