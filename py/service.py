@@ -7,7 +7,7 @@ from sklearn.ensemble import RandomForestRegressor
 from statsmodels.tsa.stattools import acf
 
 app = FastAPI()
-revision = "base"
+revision = "S5"
 
 
 class Series(BaseModel):
